@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "293765688381",
+    "project_id": "bankship-b0b8b",
+    "storage_bucket": "bankship-b0b8b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:293765688381:android:a4013b09deb90e5d014e54",
+        "android_client_info": {
+          "package_name": "com.example.bankship"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSkQeSfRfcGaCG-PB1zpWN6IYjbvTtERs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
