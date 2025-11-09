@@ -11,6 +11,24 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.BankShip">
         <activity
+            android:name=".activity.ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.ChartActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.TradeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.MarketActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.RegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.LoginActivity"
+            android:exported="false" />
+        <activity
             android:name=".activity.OverviewActivity"
             android:exported="false" />
         <activity
@@ -24,8 +42,7 @@
         </activity>
         <activity
             android:name=".activity.MainActivity"
-            android:exported="true">
-        </activity>
+            android:exported="true" />
     </application>
 
 </manifest>

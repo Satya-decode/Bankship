@@ -13,10 +13,6 @@ class TransactionAdapter(private val list: ArrayList<Transaction>):
 RecyclerView.Adapter<TransactionAdapter.ViewHolder>(){
     class ViewHolder(val binding: ViewholderLastTransactionBinding): RecyclerView.ViewHolder(binding.root)
 
-
-
-
-
     override fun onCreateViewHolder(
         parent: ViewGroup,
         viewType: Int

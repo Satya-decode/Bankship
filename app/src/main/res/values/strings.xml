@@ -11,4 +11,8 @@
     <string name="send">Send</string>
     <string name="convert">Convert</string>
     <string name="name">Name</string>
+    <string name="already_have_an_account_login">Already have an account? Login</string>
+    <string name="bankship_logo">BankShip Logo</string>
+    <string name="register">Register</string>
+    <string name="create_account">Create Account</string>
 </resources>

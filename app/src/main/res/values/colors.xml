@@ -7,5 +7,9 @@
     <color name="blue">#4068CA</color>
     <color name="purple">#8359C7</color>
     <color name="pink">#D34D8F</color>
+    <color name="light_gray">#D3D3D3</color>
+    <color name="dark_gray">#A9A9A9</color> <!-- or try #505050 for stronger effect -->
+    <!-- soft neutral gray -->
+
 
 </resources>
