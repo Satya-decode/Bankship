@@ -33,6 +33,7 @@ class OverviewActivity : AppCompatActivity() {
         setVariable()
         bundle()
         initLastTransaction()
+        initBottomNav()
 
     }
 
@@ -116,6 +117,41 @@ class OverviewActivity : AppCompatActivity() {
                 days.add(format.format(calendar.time))
             }
             days
+        }
+    }
+
+    private fun initBottomNav() {
+        binding.bottomNav.selectedItemId = com.example.bankship.R.id.nav_home
+
+        binding.bottomNav.setOnItemSelectedListener { item ->
+            when (item.itemId) {
+                com.example.bankship.R.id.nav_home -> true
+                com.example.bankship.R.id.nav_market -> {
+                    startActivity(Intent(this, MarketActivity::class.java))
+                    overridePendingTransition(0, 0)
+                    finish()
+                    true
+                }
+                com.example.bankship.R.id.nav_trade -> {
+                    startActivity(Intent(this, TradeActivity::class.java))
+                    overridePendingTransition(0, 0)
+                    finish()
+                    true
+                }
+                com.example.bankship.R.id.nav_chart -> {
+                    startActivity(Intent(this, ChartActivity::class.java))
+                    overridePendingTransition(0, 0)
+                    finish()
+                    true
+                }
+                com.example.bankship.R.id.nav_profile -> {
+                    startActivity(Intent(this, ProfileActivity::class.java))
+                    overridePendingTransition(0, 0)
+                    finish()
+                    true
+                }
+                else -> false
+            }
         }
     }
 }

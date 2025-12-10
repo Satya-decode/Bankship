@@ -34,4 +34,7 @@
     <string name="receive">Receive</string>
     <string name="see_more">See More</string>
     <string name="logout">Logout</string>
+    <string name="title">Title</string>
+    <string name="date">Date</string>
+    <string name="_0">0</string>
 </resources>
