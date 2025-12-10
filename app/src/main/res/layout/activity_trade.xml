@@ -1,10 +1,108 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".activity.TradeActivity">
+    android:padding="16dp">
+
+    <!-- Pair Title -->
+    <TextView
+        android:id="@+id/txtPair"
+        android:text="@string/btc_usdt"
+        android:textStyle="bold"
+        android:textSize="28sp"
+        android:layout_marginTop="18dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <!-- Chart -->
+    <ImageView
+        android:id="@+id/imgChart"
+        android:src="@drawable/bar_graph"
+        android:layout_width="0dp"
+        android:layout_height="200dp"
+        android:layout_marginTop="18dp"
+        app:layout_constraintTop_toBottomOf="@id/txtPair"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Buy/Sell group -->
+    <RadioGroup
+        android:id="@+id/tradeTypeGroup"
+        android:orientation="horizontal"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        app:layout_constraintTop_toBottomOf="@id/imgChart"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <RadioButton
+            android:id="@+id/rbBuy"
+            android:text="@string/buy"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:checked="true"
+            android:layout_height="wrap_content"/>
+
+        <RadioButton
+            android:id="@+id/rbSell"
+            android:text="@string/sell"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"/>
+    </RadioGroup>
+
+    <!-- Price -->
+    <EditText
+        android:id="@+id/etPrice"
+        android:hint="@string/price_usdt"
+        android:inputType="numberDecimal"
+        android:layout_width="0dp"
+        android:layout_height="55dp"
+        android:layout_marginTop="15dp"
+        app:layout_constraintTop_toBottomOf="@id/tradeTypeGroup"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Amount -->
+    <EditText
+        android:id="@+id/etAmount"
+        android:hint="@string/amount_btc"
+        android:inputType="numberDecimal"
+        android:layout_width="0dp"
+        android:layout_height="55dp"
+        android:layout_marginTop="10dp"
+        app:layout_constraintTop_toBottomOf="@id/etPrice"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Total -->
+    <TextView
+        android:id="@+id/txtTotal"
+        android:text="@string/total_0_usdt"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="15dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/etAmount"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <!-- Button -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnTrade"
+        android:text="@string/buy_btc"
+        android:layout_width="0dp"
+        android:layout_height="55dp"
+        android:layout_marginTop="34dp"
+        android:background="@drawable/edt_btn"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

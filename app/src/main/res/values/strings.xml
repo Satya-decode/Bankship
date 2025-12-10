@@ -15,4 +15,23 @@
     <string name="bankship_logo">BankShip Logo</string>
     <string name="register">Register</string>
     <string name="create_account">Create Account</string>
+    <string name="send_money">Send Money</string>
+    <string name="convert_currency">Convert Currency</string>
+    <string name="all_coins">All Coins</string>
+    <string name="top_trending">Top Trending</string>
+    <string name="all_coin">All Coins</string>
+    <string name="search_coins">Search coins</string>
+    <string name="btc_usdt">BTC / USDT</string>
+    <string name="buy">Buy</string>
+    <string name="sell">Sell</string>
+    <string name="price_usdt">Price (USDT)</string>
+    <string name="amount_btc">Amount (BTC)</string>
+    <string name="total_0_usdt">Total: 0 USDT</string>
+    <string name="buy_btc">Buy BTC</string>
+    <string name="convert_now">Convert Now</string>
+    <string name="amount">Amount</string>
+    <string name="quick_money_transfer">Quick Money Transfer</string>
+    <string name="receive">Receive</string>
+    <string name="see_more">See More</string>
+    <string name="logout">Logout</string>
 </resources>

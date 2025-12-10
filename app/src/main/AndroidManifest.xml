@@ -11,6 +11,24 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.BankShip">
         <activity
+            android:name=".activity.ReceiveActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.TransactionActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.ConvertActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.SendActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.ProfileScreenActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.SendMoneyActivity"
+            android:exported="false" />
+        <activity
             android:name=".activity.ProfileActivity"
             android:exported="false" />
         <activity

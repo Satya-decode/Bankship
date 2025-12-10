@@ -1,17 +1,18 @@
 package com.example.bankship.activity
 
 import android.os.Bundle
-import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
-import com.example.bankship.R
+import com.example.bankship.databinding.ActivityTradeBinding
 
 class TradeActivity : AppCompatActivity() {
+
+    lateinit var binding: ActivityTradeBinding
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        enableEdgeToEdge()
-        setContentView(R.layout.activity_trade)
+        binding = ActivityTradeBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+
 
     }
 }

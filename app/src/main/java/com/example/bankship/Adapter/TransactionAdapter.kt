@@ -28,17 +28,18 @@ RecyclerView.Adapter<TransactionAdapter.ViewHolder>(){
     }
 
     override fun onBindViewHolder(holder: TransactionAdapter.ViewHolder, position: Int) {
+        val transaction = list[position]
         Glide.with(holder.itemView.context)
-            .load(list[position].ImageUrl)
+            .load(transaction.ImageUrl)
             .into(holder.binding.Img)
 
-        holder.binding.pricetxt.text = "$" + list[position].amount
-        holder.binding.locationTxt.text = list[position].name
-        holder.binding.dateTxt.text = list[position].date
+        holder.binding.locationTxt.text = transaction.name
+        holder.binding.dateTxt.text = transaction.date
 
+        val amount = transaction.amount.toDouble()
+        holder.binding.pricetxt.text = String.format("$%.2f", amount)
 
-        val amount = list[position].amount.toDouble()
-        if (amount>=0){
+        if (amount >= 0){
             holder.binding.pricetxt.setTextColor(Color.GREEN)
         }else{
             holder.binding.pricetxt.setTextColor(Color.RED)
