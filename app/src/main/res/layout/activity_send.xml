@@ -15,6 +15,7 @@
         android:textColor="@android:color/white"
         android:textSize="44sp"
         android:textStyle="bold"
+        android:fontFamily="@font/aclonica"
         android:layout_marginTop="35dp"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintStart_toStartOf="parent"/>

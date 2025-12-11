@@ -2,18 +2,21 @@
 <androidx.constraintlayout.widget.ConstraintLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:padding="20dp"
-    android:background="@color/black">
+    android:background="#1F222A"
+    tools:context=".activity.ConvertActivity">
 
     <TextView
         android:id="@+id/titleConvert"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/convert_currency"
+        android:text="Convert Currency"
         android:textColor="@android:color/white"
-        android:textSize="39sp"
+        android:textSize="35sp"
+        android:fontFamily="@font/aclonica"
         android:textStyle="bold"
         android:layout_marginTop="45dp"
         app:layout_constraintTop_toTopOf="parent"
@@ -23,7 +26,7 @@
         android:id="@+id/etAmountConvert"
         android:layout_width="0dp"
         android:layout_height="55dp"
-        android:hint="@string/amount"
+        android:hint="Amount in USD"
         android:inputType="numberDecimal"
         android:padding="10dp"
         android:textColor="@android:color/white"
@@ -38,7 +41,7 @@
         android:id="@+id/btnConvertNow"
         android:layout_width="0dp"
         android:layout_height="55dp"
-        android:text="@string/convert_now"
+        android:text="Convert Now"
         android:textSize="21sp"
         android:textStyle="bold"
         android:background="@drawable/edt_btn"
@@ -46,5 +49,51 @@
         app:layout_constraintTop_toBottomOf="@id/etAmountConvert"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Result Card -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/resultCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:visibility="gone"
+        app:cardBackgroundColor="#2A2D3A"
+        app:cardCornerRadius="16dp"
+        app:layout_constraintTop_toBottomOf="@id/btnConvertNow"
+        tools:visibility="visible">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/fromAmount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="100.00 USD"
+                android:textColor="@android:color/white"
+                android:textSize="20sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"/>
+
+            <TextView
+                android:id="@+id/toAmount"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                tools:text="8,350.00 INR"
+                android:textColor="#4CAF50"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:gravity="end"
+                android:layout_marginStart="16dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toEndOf="@id/fromAmount"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

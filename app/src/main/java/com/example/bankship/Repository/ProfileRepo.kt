@@ -18,13 +18,9 @@ class ProfileRepo {
             override fun onDataChange(snapshot: DataSnapshot) {
                 val profile = snapshot.getValue(Profile::class.java)
                 profileLiveData.value = profile
-
             }
-
             override fun onCancelled(error: DatabaseError) {
-
             }
-
         })
         return profileLiveData
     }

@@ -43,4 +43,5 @@
     <string name="marco_example_com">marco@example.com</string>
     <string name="receive_money">Receive Money</string>
     <string name="generate_qr">Generate QR</string>
+    <string name="transactions">Transactions</string>
 </resources>
