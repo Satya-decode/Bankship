@@ -121,37 +121,34 @@ class OverviewActivity : AppCompatActivity() {
     }
 
     private fun initBottomNav() {
-        binding.bottomNav.selectedItemId = com.example.bankship.R.id.nav_home
+        binding.homeBtn.setOnClickListener {
+            startActivity(Intent(this, MainActivity::class.java))
+            overridePendingTransition(0, 0)
+            finish()
+        }
 
-        binding.bottomNav.setOnItemSelectedListener { item ->
-            when (item.itemId) {
-                com.example.bankship.R.id.nav_home -> true
-                com.example.bankship.R.id.nav_market -> {
-                    startActivity(Intent(this, MarketActivity::class.java))
-                    overridePendingTransition(0, 0)
-                    finish()
-                    true
-                }
-                com.example.bankship.R.id.nav_trade -> {
-                    startActivity(Intent(this, TradeActivity::class.java))
-                    overridePendingTransition(0, 0)
-                    finish()
-                    true
-                }
-                com.example.bankship.R.id.nav_chart -> {
-                    startActivity(Intent(this, ChartActivity::class.java))
-                    overridePendingTransition(0, 0)
-                    finish()
-                    true
-                }
-                com.example.bankship.R.id.nav_profile -> {
-                    startActivity(Intent(this, ProfileActivity::class.java))
-                    overridePendingTransition(0, 0)
-                    finish()
-                    true
-                }
-                else -> false
-            }
+        binding.marketBtn.setOnClickListener {
+            startActivity(Intent(this, MarketActivity::class.java))
+            overridePendingTransition(0, 0)
+            finish()
+        }
+
+        binding.tradeBtn.setOnClickListener {
+            startActivity(Intent(this, TradeActivity::class.java))
+            overridePendingTransition(0, 0)
+            finish()
+        }
+
+        binding.chartBtn.setOnClickListener {
+            startActivity(Intent(this, ChartActivity::class.java))
+            overridePendingTransition(0, 0)
+            finish()
+        }
+
+        binding.profileBtn.setOnClickListener {
+            startActivity(Intent(this, ProfileActivity::class.java))
+            overridePendingTransition(0, 0)
+            finish()
         }
     }
 }

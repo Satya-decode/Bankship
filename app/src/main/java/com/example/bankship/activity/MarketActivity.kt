@@ -7,7 +7,7 @@ import com.example.bankship.databinding.ActivityMarketBinding
 
 class MarketActivity : AppCompatActivity() {
 
-    lateinit var binding: ActivityMarketBinding
+    private lateinit var binding: ActivityMarketBinding
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -18,37 +18,32 @@ class MarketActivity : AppCompatActivity() {
     }
 
     private fun initBottomNav() {
-        binding.bottomNav.selectedItemId = com.example.bankship.R.id.nav_market
+        binding.homeBtn.setOnClickListener {
+            startActivity(Intent(this, MainActivity::class.java))
+            overridePendingTransition(0, 0)
+            finish()
+        }
 
-        binding.bottomNav.setOnItemSelectedListener { item ->
-            when (item.itemId) {
-                com.example.bankship.R.id.nav_home -> {
-                    startActivity(Intent(this, MainActivity::class.java))
-                    overridePendingTransition(0, 0)
-                    finish()
-                    true
-                }
-                com.example.bankship.R.id.nav_market -> true
-                com.example.bankship.R.id.nav_trade -> {
-                    startActivity(Intent(this, TradeActivity::class.java))
-                    overridePendingTransition(0, 0)
-                    finish()
-                    true
-                }
-                com.example.bankship.R.id.nav_chart -> {
-                    startActivity(Intent(this, ChartActivity::class.java))
-                    overridePendingTransition(0, 0)
-                    finish()
-                    true
-                }
-                com.example.bankship.R.id.nav_profile -> {
-                    startActivity(Intent(this, ProfileActivity::class.java))
-                    overridePendingTransition(0, 0)
-                    finish()
-                    true
-                }
-                else -> false
-            }
+        binding.marketBtn.setOnClickListener {
+            // Already on the market screen
+        }
+
+        binding.tradeBtn.setOnClickListener {
+            startActivity(Intent(this, TradeActivity::class.java))
+            overridePendingTransition(0, 0)
+            finish()
+        }
+
+        binding.chartBtn.setOnClickListener {
+            startActivity(Intent(this, ChartActivity::class.java))
+            overridePendingTransition(0, 0)
+            finish()
+        }
+
+        binding.profileBtn.setOnClickListener {
+            startActivity(Intent(this, ProfileActivity::class.java))
+            overridePendingTransition(0, 0)
+            finish()
         }
     }
 }

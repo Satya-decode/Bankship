@@ -83,40 +83,28 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun initBottomNav() {
+        binding.homeBtn.setOnClickListener {
+            // Already on the home screen
+        }
 
-        binding.bottomNav.selectedItemId = com.example.bankship.R.id.nav_home
+        binding.marketBtn.setOnClickListener {
+            startActivity(Intent(this, MarketActivity::class.java))
+            overridePendingTransition(0, 0)
+        }
 
-        binding.bottomNav.setOnItemSelectedListener { item ->
-            when (item.itemId) {
+        binding.tradeBtn.setOnClickListener {
+            startActivity(Intent(this, TradeActivity::class.java))
+            overridePendingTransition(0, 0)
+        }
 
-                com.example.bankship.R.id.nav_home -> true
+        binding.chartBtn.setOnClickListener {
+            startActivity(Intent(this, ChartActivity::class.java))
+            overridePendingTransition(0, 0)
+        }
 
-                com.example.bankship.R.id.nav_market -> {
-                    startActivity(Intent(this, MarketActivity::class.java))
-                    overridePendingTransition(0, 0)
-                    true
-                }
-
-                com.example.bankship.R.id.nav_trade -> {
-                    startActivity(Intent(this, TradeActivity::class.java))
-                    overridePendingTransition(0, 0)
-                    true
-                }
-
-                com.example.bankship.R.id.nav_chart -> {
-                    startActivity(Intent(this, ChartActivity::class.java))
-                    overridePendingTransition(0, 0)
-                    true
-                }
-
-                com.example.bankship.R.id.nav_profile -> {
-                    startActivity(Intent(this, ProfileActivity::class.java))
-                    overridePendingTransition(0, 0)
-                    true
-                }
-
-                else -> false
-            }
+        binding.profileBtn.setOnClickListener {
+            startActivity(Intent(this, ProfileActivity::class.java))
+            overridePendingTransition(0, 0)
         }
     }
 }

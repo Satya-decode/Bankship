@@ -16,7 +16,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:srcCompat="@drawable/background" />
+        app:srcCompat="@drawable/black" />
 
     <ImageView
         android:id="@+id/arcs"
@@ -64,7 +64,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="0.7"
             android:layout_marginEnd="16dp"
-            android:background="@drawable/green_bgm"
+            android:background="@drawable/edt_btn"
             android:text="@string/get_started"
             android:textColor="@color/black"
             android:textSize="16sp"

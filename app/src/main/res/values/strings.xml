@@ -37,4 +37,10 @@
     <string name="title">Title</string>
     <string name="date">Date</string>
     <string name="_0">0</string>
+    <string name="send_now">Send Now</string>
+    <string name="enter_amount">Enter Amount</string>
+    <string name="security">Security</string>
+    <string name="marco_example_com">marco@example.com</string>
+    <string name="receive_money">Receive Money</string>
+    <string name="generate_qr">Generate QR</string>
 </resources>
