@@ -2,7 +2,6 @@ package com.example.bankship.activity
 
 import android.content.Intent
 import android.os.Bundle
-import android.view.View
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.ViewModelProvider
 import androidx.recyclerview.widget.LinearLayoutManager
@@ -11,6 +10,8 @@ import com.example.bankship.Adapter.FriendsAdapter
 import com.example.bankship.Domain.Profile
 import com.example.bankship.ViewModel.ProfileViewModel
 import com.example.bankship.databinding.ActivityMainBinding
+import java.text.NumberFormat
+import java.util.Locale
 
 class MainActivity : AppCompatActivity() {
 
@@ -25,40 +26,41 @@ class MainActivity : AppCompatActivity() {
         initPopular()
         initButtons()
         initBottomNav()
-
     }
 
     private fun initPopular() {
-        binding.progressBar.visibility = View.VISIBLE
-        binding.scrollView2.visibility = View.GONE
-
         val viewModel = ViewModelProvider(this)[ProfileViewModel::class.java]
 
         viewModel.profileLiveData.observe(this) { profile ->
             if (profile != null) {
                 this.profile = profile
-                binding.progressBar.visibility = View.GONE
-                binding.scrollView2.visibility = View.VISIBLE
 
                 binding.nameTxt.text = profile.profileName
-                binding.totalTxt.text = profile.totalbalance
-                binding.income.text = profile.income
-                binding.outcome.text = profile.outcome
+
+                // Format the currency values to match the design
+                val currencyFormat = NumberFormat.getCurrencyInstance(Locale.US)
+                try {
+                    binding.totalTxt.text = currencyFormat.format(profile.totalbalance.toDouble())
+                    binding.income.text = currencyFormat.format(profile.income.toDouble())
+                    binding.outcome.text = currencyFormat.format(profile.outcome.toDouble())
+                } catch (e: NumberFormatException) {
+                    // Fallback in case the data is not a valid number
+                    binding.totalTxt.text = profile.totalbalance
+                    binding.income.text = profile.income
+                    binding.outcome.text = profile.outcome
+                }
 
                 Glide.with(this)
                     .load(profile.profileImage)
                     .into(binding.profileImg)
-
-                Glide.with(this)
-                    .load(profile.banner)
-                    .into(binding.banner)
 
                 binding.friendsList.layoutManager =
                     LinearLayoutManager(this, LinearLayoutManager.HORIZONTAL, false)
 
                 binding.friendsList.adapter = FriendsAdapter(profile.friend)
 
-                binding.detailLayout.setOnClickListener {
+                // Set the click listener on the balance card to navigate to the overview
+                binding.balanceCard.setOnClickListener {
                     val intent = Intent(this, OverviewActivity::class.java)
                     intent.putExtra("object", profile)
                     startActivity(intent)
@@ -68,7 +70,6 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun initButtons() {
-
         binding.sendBanner.setOnClickListener {
             startActivity(Intent(this, SendActivity::class.java))
         }

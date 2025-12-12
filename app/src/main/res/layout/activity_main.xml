@@ -54,7 +54,7 @@
                     android:id="@+id/notificationBtn"
                     android:layout_width="24dp"
                     android:layout_height="24dp"
-                    android:src="@drawable/bell"
+                    android:src="@drawable/ring"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintTop_toTopOf="parent"
                     app:layout_constraintBottom_toBottomOf="parent"/>

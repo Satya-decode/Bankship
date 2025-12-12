@@ -67,7 +67,7 @@
             android:background="@drawable/edt_btn"
             android:text="@string/get_started"
             android:textColor="@color/black"
-            android:textSize="24sp"
+            android:textSize="20sp"
             android:textStyle="bold" />
 
         <androidx.appcompat.widget.AppCompatButton
@@ -79,7 +79,7 @@
             android:background="@drawable/semi_white_bg"
             android:text="@string/order"
             android:textColor="#fff"
-            android:textSize="21sp"
+            android:textSize="20sp"
             android:textStyle="bold" />
     </LinearLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>

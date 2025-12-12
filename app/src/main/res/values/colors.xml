@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- NOTE: user requested converting white to dark orange; this replaces the `white` color value globally -->
     <color name="black">#FF000000</color>
-    <color name="white">#FFFF8C00</color> <!-- dark orange (converted from white) -->
+    <color name="white">#FFFFFFFF</color>
     <color name="green">#FF008000</color>
 
     <!-- Your Original Colors (or placeholders to fix build) -->
@@ -15,4 +14,6 @@
 
     <!-- Background for your custom Nav Bar -->
     <color name="nav_background_color">#262d3a</color>
+    <color name="darkBlue">#262d3a</color> <!-- Fixing the missing resource error -->
+
 </resources>

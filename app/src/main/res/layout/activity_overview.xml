@@ -58,7 +58,7 @@
                     android:layout_weight="0"
                     android:background="@drawable/semi_white_bg"
                     android:padding="12dp"
-                    app:srcCompat="@drawable/bell" />
+                    app:srcCompat="@drawable/ring" />
 
             </LinearLayout>
 
